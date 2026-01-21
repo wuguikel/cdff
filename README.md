@@ -14,9 +14,18 @@ Object detection requires careful handling of two types of features: multi-scale
 <!-- ## Notes -->
 
 ## Updates
-- 2026/01/03: The source code for CDFF+YOLO has been officially released. Pretrained weights will be provided in the near future.
+- 2026/01/03: The source code for CDFF+YOLO has been officially released.
+- 2026/01/21: Pretrained weights have been uploaded.
 
-<!-- ## Performance -->
+## Performance (COCO benchmark)
+
+| Model | #Params(M) | FLOPs(G) | AP | AP50 | AP75 | Latency(ms)|
+|:---------------|:----:|:---:|:--:|:--:|:--:|:--:|
+| [CDFF + YOLOv10-N](https://pan.baidu.com/s/1nsgb49UsEIx5K3sbjOVUbw?pwd=rbau)  |     2.3  |	6.7 	| 41.4 |	57.3 |	45.0 	|	16.3 |
+| [CDFF + YOLOv10-S](https://pan.baidu.com/s/1H4_HGHJMVnCyBWL9sVYdVQ?pwd=a32m)  |     7.4  |	22.6 	| 48.2 |	65.0 |	52.3 	|	38.1 |
+| [CDFF + YOLOv10-M](https://pan.baidu.com/s/1p1QfFTFyG3XvPV3n5kotYA?pwd=i2tk)  |     15.7 |	62.2 	| 52.5 |	69.6 |	57.4 	|	79.8 |
+| [CDFF + YOLOv10-L](https://pan.baidu.com/s/1hNzPTzLb1KjpbGJIyNTUPA?pwd=mqa6)  |     24.8 |	126.3 |	54.0 |	71.0 |	59.0 	|	151.3 |
+| [CDFF + YOLOv10-X](https://pan.baidu.com/s/1zhY7MC755RWgwYnlziV04Q?pwd=8st4)  |     30.5 |	169.6 |	54.6 |	71.6 |	59.6 	|	199.8 |
 
 ## Installation
 `conda` virtual environment is recommended. 
